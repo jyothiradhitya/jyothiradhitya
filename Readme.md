@@ -57,6 +57,7 @@
 - 🤖 Automation 360 RPA Essentials — Automation Anywhere
 
 Full credentials on [Credly ↗](https://www.credly.com/users/jyothiradhitya-somayajula)
+Google credentials on [GD ](https://me.developers.google.com/u/111937974491975548891)
 
 ---
 
